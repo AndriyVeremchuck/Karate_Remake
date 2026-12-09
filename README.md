@@ -1,4 +1,4 @@
-**[Завантажити готовий APK для Android](https://github.com/AndriyVeremchuck/Karate_Remake/raw/refs/heads/main/karate_remake.apk)** — потрібен доступ до приватного репозиторію GitHub.
+**[Завантажити готовий APK для Android](https://github.com/AndriyVeremchuck/Karate_Remake/raw/refs/heads/main/karate_remake.apk)**
 
 # Karate Champ — ремейк (Flutter + Flame)
 
